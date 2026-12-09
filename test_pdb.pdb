@@ -1,0 +1,8 @@
+TEST
+MODEL        1
+ATOM      1  C   LIG     1     117.996  84.280 -24.716  1.00  0.00      LIG
+ATOM      2  C   LIG     1     117.262  85.058 -23.602  1.00  0.00      LIG
+ATOM      3  C   LIG     1     117.456  84.436 -22.188  1.00  0.00      LIG
+END
+TER
+END
